@@ -1,0 +1,68 @@
+:root{--ink:#132a3a;--paper:#fff;--line:#d6dfe3;--teal:#08665d}
+body,#play{background:#edf1f3}#play:before,#waves{display:none}
+#bar{background:#102635;padding: max(12px,env(safe-area-inset-top)) 4% 12px;border:0}
+.logo img{height:30px}.logo{gap:9px;font-size:1.35rem}
+nav button,.toptools button,nav button.on{border-radius:5px}
+nav button.on{background:#ffffff13;color:white;box-shadow:inset 0 -2px #76d8c6}
+nav button{font-weight:500;color:#ccd8df}.toptools button{background:transparent;border:0}
+#world.hub,#world.workspace{color:var(--ink);overflow:auto}
+.deck,.work{width:min(92%,1140px);padding:clamp(23px,3.8vh,44px) 0 max(22px,var(--bottom));margin:auto}
+.deckhead h1,.work h1{font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.043em;font-weight:700}
+.deck small,.workhead small,.contacts small,.recordbar small{color:#17665f;font-size:.72rem;letter-spacing:.105em;margin-bottom:6px}
+.rankbox,.rankbox b,.help,.footnote{color:#405865}.rankbox svg{color:#087768}.rankbox .meter{background:#d2dde0}
+.missions{margin:23px 0 29px;gap:21px}
+.mission,.mission.now,.shortcut,.site,#task,.recordbar{border-radius:8px;background:white;box-shadow:0 2px 4px #0e293505;border:1px solid #d5dfe3;color:var(--ink)}
+.mission:hover,.shortcut:hover,.contact:hover{border-color:#559691;box-shadow:0 6px 18px #122d3914}
+.art{height:clamp(122px,17vh,185px);background:#d2dbdf}
+.art:before,.art:after{display:none}
+.art .sitephoto,.sitephoto{width:100%;height:100%;object-fit:cover;filter:saturate(.8);display:block}
+.m1 .sitephoto,.site figure .sitephoto{object-position:center 56%}.m2 .sitephoto{object-position:center 34%}.m3 .sitephoto{object-position:center 39%}
+.art b{background:#fff;color:#0b4d48;font-size:.72rem;letter-spacing:.005em;border-radius:4px;padding:6px 10px;box-shadow:0 1px 5px #0001}
+.info{padding:17px 19px;gap:6px}.info small{font-size:.67rem;color:#166761;margin:0}
+.info strong{font-size:clamp(1.01rem,1.5vw,1.22rem);font-weight:700;letter-spacing:-.025em;line-height:1.25}
+.info span,.shortcut span{color:#536979;font-size:.88rem}
+.info i{font-style:normal;position:absolute;top:11px;right:17px;font-size:1.16rem;color:#60808a}
+.shortcut svg,.shortcut:nth-child(2) svg,.shortcut:last-child svg{color:var(--teal)}
+.extra small:after{background:#cbd8db}.extra small{margin-bottom:13px}
+.footnote{font-size:.82rem}.workhead,.contact,.layout,.recordbar>div{display:flex;align-items:center;gap:18px}
+.workhead{justify-content:space-between;margin-bottom:23px}.layout{align-items:stretch;gap:24px}.site{flex:1;overflow:hidden}
+.site figure{height:clamp(205px,31vh,365px);margin:0;position:relative}
+.site figcaption{position:absolute;inset:auto 0 0;padding:40px 22px 18px;background:linear-gradient(transparent,#071828ce);color:white;font-weight:600}
+.contacts,.recordbar{padding:22px}.staffgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.contact{text-align:left;justify-content:start;padding:11px 0;border:1px solid transparent;gap:11px}
+.contact span span,.recordbar span{display:block;color:#546975;font-size:.83rem;font-weight:400;margin-top:3px}
+.contact svg{margin-left:auto;color:var(--teal)}.contact:hover{border-color:transparent;background:#f1f6f6;box-shadow:none}
+.subtle,.returnDesk{background:white;border:1px solid #c7d4da;border-radius:6px;color:#294654;padding:11px 15px;white-space:nowrap;font-size:.9rem}
+.returnDesk{position:absolute;bottom:15px;left:8px;z-index:5}
+.workspace #task{width:40%;margin:0;padding:26px;max-height:none;overflow:visible}
+.workspace #task h2{font-size:1.48rem}.workspace #task p{margin:15px 0 21px;line-height:1.55}
+.steps{margin:16px 0 24px}.steps i.today{background:#157668}
+.recordbar{margin-top:22px}.recordbar>div{margin-top:16px;align-items:stretch}
+.recordbar>div>div{flex:1;border-top:3px solid #d6dfe3;padding-top:8px;font-size:.95rem}
+.recordbar>div>.present,.recordbar>div>.past{border-color:#107569}
+.recordbar span{margin-bottom:4px}.recordbar .later{color:#647782}
+#panel{border:1px solid #dae2e5;border-radius:10px;box-shadow:0 18px 90px #071a2c30}
+dialog::backdrop{background:#0b203489;backdrop-filter:blur(2px)}
+.paperhead,.facts,.witness,.speaker p,.trend{background:#f1f5f6}
+.primary,.choice,.secondary,.inside .on,.link,.close,.person,.actions button,.speaker p,.witness,.facts,.trend,.lesson,.aid,.ask button,.conversation,.log p,.log strong,details,.medals>div,.menulist button{border-radius:6px;box-shadow:none}
+.primary,.secondary,.choice,.person{font-size:.96rem}.secondary,.close{border:1px solid #cbd9dd;background:white}
+.primary{background:#09695e}.speaker p{font-size:1rem}.face{background:#dee5e8;object-fit:cover}
+.medals>div.won{background:#edf6f4;border-color:#cbe1de}.medals>div.won svg{color:#19786b}
+.dusk #play:after{background:#bdced7}.field .stageTitle{background:#102635;padding:11px 16px;border-radius:6px}
+.field #view{background:#d2e0e5;border-radius:8px}.field #task{overflow:auto}
+@media(max-width:950px){.missions{grid-template-columns:repeat(2,minmax(0,1fr))}.staffgrid{grid-template-columns:1fr}.workspace #task{width:49%;padding:18px}.layout{gap:14px}.site figure{height:216px}}
+@media(max-width:720px){
+ #bar{padding:var(--top) 4% 6px;gap:7px}.logo span{display:block}.logo{font-size:1.23rem}nav button{font-size:.84rem}
+ .deckhead{align-items:start;gap:8px;flex-direction:column}.deckhead small{display:none}
+ .rankbox{width:100%;font-size:.85rem;font-weight:400;gap:8px}.rankbox b{display:block;font-weight:500}.rankbox span{flex:1;display:flex;align-items:center;gap:16px}.rankbox .meter{margin:0;flex:1}
+ .missions{grid-template-columns:1fr;margin:18px 0 24px;gap:12px}
+ .mission{flex-direction:row;align-items:stretch;min-height:120px}.art{height:auto;flex:none;width:31%}.art b{top:auto;bottom:5px;left:4px;right:4px;padding:4px 1px;font-size:.64rem}
+ .info{padding:15px;justify-content:center;gap:7px}.info small{font-size:.625rem;letter-spacing:.07em}.info strong{font-size:1.06rem}.info span{font-size:.79rem}.info i{display:none}
+ .shortcuts{grid-template-columns:1fr;gap:8px}.shortcut{flex-direction:row;text-align:left;gap:14px;padding:13px 15px;font-size:.94rem}.shortcut div{display:flex;justify-content:space-between;align-items:center;flex:1}
+ .layout{flex-direction:column}.workspace #task{order:-1;width:100%;padding:17px}.contacts,.recordbar{padding:16px}
+ .workhead h1{font-size:1.45rem}.workhead small{font-size:.63rem}.workhead{gap:10px;margin-bottom:15px}.subtle{padding:9px}
+ .workspace #task h2{font-size:1.28rem}.workspace #task p{margin:11px 0}.steps{margin:11px 0 16px}
+ .recordbar>div{display:grid;grid-template-columns:1fr 1fr}.site figure{height:180px}.contact{padding:4px 0}
+ .staffgrid{gap:10px}.contact .face{width:46px;height:46px}
+ .returnDesk{font-size:.74rem;bottom:5px;padding:6px 9px}
+}
